@@ -62,7 +62,7 @@ Python, pandas, NumPy, matplotlib, seaborn, Jupyter Notebook
 
 An interactive Tableau dashboard tracking booking cancellations across the City Hotel and Resort Hotel.
 
-![Hotel Booking Cancellation Dashboard](images/dashboard.png)
+![Hotel Booking Cancellation Dashboard](Hotel%20Booking%20Cancellation%20Dashboard.png)
 
 **[View the interactive dashboard on Tableau Public](https://public.tableau.com/views/HotelBookingCancellationDashboard_17981167671330/HotelBookingCancellationDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 
