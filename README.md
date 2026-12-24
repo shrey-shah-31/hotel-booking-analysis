@@ -80,5 +80,5 @@ Hotel Booking Demand dataset, by Nuno Antonio, Ana de Almeida and Luis Nunes (pu
 
 ## Author
 
-**Shrey Shah**: B.Tech Computer Science student, interested in data analytics and healthcare analytics.
+**Shrey Shah**: B.E in Computer Science student, interested in data analytics and business/healthcare analytics.
 [LinkedIn](https://www.linkedin.com/) | [GitHub](https://github.com/)
