@@ -58,6 +58,27 @@ Python, pandas, NumPy, matplotlib, seaborn, Jupyter Notebook
 | `hotel_bookings_2.csv` | Dataset |
 | `Hotel_Booking_Analysis_Report.pdf` | Written summary report |
 
+## Dashboard
+
+An interactive Tableau dashboard tracking booking cancellations across the City Hotel and Resort Hotel.
+
+![Hotel Booking Cancellation Dashboard](images/dashboard.png)
+
+**[View the interactive dashboard on Tableau Public](https://public.tableau.com/views/HotelBookingCancellationDashboard_17981167671330/HotelBookingCancellationDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
+
+**Headline numbers (cleaned data)**
+
+| Total bookings | Cancellation rate | Lost revenue (ADR x nights) |
+|---|---|---|
+| 86,637 | 27.7% | about 11.48 million |
+
+**What the dashboard shows**
+
+- **Lead time:** cancellations rise from 8.5% (0-7 days) to about 40% (6 months or more).
+- **Year:** the rate grew from 20.6% in 2015 to 32.0% in 2017 (both are partial years).
+- **Month:** the City Hotel is higher in most months, while the Resort Hotel peaks in summer.
+- **Channel:** Online TA brings the most bookings and has the highest cancellation rate of the main channels.
+
 ## How to Run
 
 ```bash
