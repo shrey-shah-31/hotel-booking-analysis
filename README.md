@@ -55,8 +55,8 @@ Python, pandas, NumPy, matplotlib, seaborn, Jupyter Notebook
 | File | Description |
 |---|---|
 | `hotel_booking_analysis.ipynb` | Full analysis: cleaning, charts, insights, recommendations |
-| `hotel_bookings_2.csv` | Dataset |
-| `Hotel_Booking_Analysis_Report.pdf` | Written summary report |
+| `hotel_bookings.csv` | Dataset |
+| `README.md` | Written summary report |
 
 ## Dashboard
 
