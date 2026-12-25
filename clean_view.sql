@@ -1,4 +1,4 @@
--- PostgreSQL. Cleans the raw table hotel_bookings; mirrors the notebook's rules.
+
 CREATE OR REPLACE VIEW clean_bookings AS
 SELECT *, stays_in_weekend_nights + stays_in_week_nights AS total_nights
 FROM (SELECT DISTINCT * FROM hotel_bookings) AS d
